@@ -177,6 +177,14 @@ def build_semantic_descriptors_from_files(filenames):
     #Remove empty list at the end 
     sentences.remove([])      
 
+    # I am a sick man. I like cats. 
+
+    # [["I am a sick man"], [" I like cats"]]
+
+    # [["I", " ", "am", " ", "a", " "...][" ", "I"...  
+
+    # [["I", "am", "a",...]["I"...  
+                                    
     #Build and return the semantic descriptors
     return build_semantic_descriptors(sentences)  
 
@@ -186,7 +194,7 @@ def most_similar_word(word, choices, semantic_descriptors, similarity_fn):
     # Cosine function has a range of -1 to 1
     best_score = -2
 
-    #If the word is not a key or has not value in semantic_descriptors 
+    #If the word is not a key or has no value in semantic_descriptors 
     #This also considers if semantic descriptor dictionary is empty 
     #Ex. "man": {}  # key exists, but its value/inner dictionary is empty  
     if word not in semantic_descriptors or not semantic_descriptors[word]:
