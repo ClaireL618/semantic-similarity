@@ -268,22 +268,7 @@ def run_similarity_test(filename, semantic_descriptors, similarity_fn):
 if __name__ == "__main__": 
     print("Loading books...") 
     sem_descriptors = build_semantic_descriptors_from_files(["wp.txt", "sw.txt"])
-    #sem_descriptors = build_semantic_descriptors_from_files(["sw.txt"])
-    print("Done loading! Running test...") 
-    res = run_similarity_test("test.txt", sem_descriptors, cosine_similarity)
+    print("Done loading. Running test...") 
+    res = run_similarity_test("toefl_questions.txt", sem_descriptors, cosine_similarity)
     print(res, "of the guesses were correct")  
 
-
-#print (cosine_similarity({"a": 1, "b": 2, "c": 3}, {"b": 4, "c": 5, "d": 6}))   
-
-# print (build_semantic_descriptors([
-# ["i", "am", "a", "sick", "man"],
-# ["i", "am", "a", "spiteful", "man"],
-# ["i", "am", "an", "unattractive", "man"],
-# ["i", "believe", "my", "liver", "is", "diseased"],
-# ["however", "i", "know", "nothing", "at", "all", "about", "my",
-# "disease", "and", "do", "not", "know", "for", "certain",
-# "what", "ails", "me"]])) 
-
-# a = (build_semantic_descriptors_from_files(["test.txt"])) 
-# print (most_similar_word("vexed", ["annoyed", "amused", "frightened", "excited"], a, cosine_similarity))
