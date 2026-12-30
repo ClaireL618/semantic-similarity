@@ -1,14 +1,8 @@
-'''Semantic Similarity: starter code
-
-Author: Michael Guerzhoy. Last modified: Nov. 20, 2023.
-'''
-
 import math
 import re 
 
 def norm(vec):
-    '''Return the norm of a vector stored as a dictionary, as
-    described in the handout for Project 3.
+    '''Return the norm of a vector stored as a dictionary
     '''
 
     sum_of_squares = 0.0
